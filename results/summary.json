@@ -1,0 +1,78 @@
+[
+  {
+    "task": "highway-fast-v0",
+    "n_episodes": 256,
+    "seed_range": [
+      70040000,
+      70040255
+    ],
+    "hl_policy_path": "policies/highway.py",
+    "hl_bytes": 998,
+    "hl_sha256": "d35f3c4f44e4b74bfde9c2a76f0f9755fba94d07dad30a62fb29a88be074abea",
+    "nn_repo": "manuelFabiano/highway-fast-v0/dqn_highway_fast.zip",
+    "nn_bytes": 1207107,
+    "nn_params": 147466,
+    "hl_mean": 26.672494140625,
+    "hl_se": 0.3174702628802833,
+    "nn_mean": 25.844864125,
+    "nn_se": 0.4091716873251271,
+    "paired_diff_mean": 0.827630015625,
+    "paired_diff_se": 0.4693331755159923,
+    "hl_crash_rate": 0.08203125,
+    "nn_crash_rate": 0.15625,
+    "hl_p95_ms": 0.30710198916494846,
+    "nn_p95_ms": 0.13488729018718001
+  },
+  {
+    "task": "roundabout-v0",
+    "n_episodes": 256,
+    "seed_range": [
+      70040000,
+      70040255
+    ],
+    "hl_policy_path": "policies/roundabout.py",
+    "hl_bytes": 998,
+    "hl_sha256": "5859102763d96811828ebe7b8b29c5c758c375d156f477422137760d70a28b85",
+    "nn_repo": "manuelFabiano/roundabout-v0/dqn_roundabout.zip",
+    "nn_bytes": 1207106,
+    "nn_params": 147466,
+    "hl_mean": 10.0607096484375,
+    "hl_se": 0.03936245373337603,
+    "nn_mean": 9.345540394531252,
+    "nn_se": 0.05464080093832395,
+    "paired_diff_mean": 0.71516925390625,
+    "paired_diff_se": 0.06589755799569204,
+    "hl_crash_rate": 0.0234375,
+    "nn_crash_rate": 0.078125,
+    "hl_p95_ms": 0.08407488930970428,
+    "nn_p95_ms": 0.141979253385216
+  },
+  {
+    "task": "CarRacing-v3",
+    "n_episodes": 100,
+    "seed_range": [
+      1000,
+      1099
+    ],
+    "hud_masked_for_hl": true,
+    "hl_policy_path": "policies/carracing.py",
+    "hl_bytes": 996,
+    "hl_sha256": "feeb9806fdc15cb4061fedca5f6b7f49e9311dff4be686f032ee1cb95b650fcd",
+    "nn_repo": "igpaub/ppo-CarRacing-v2/ppo-CarRacing-v2.zip",
+    "nn_bytes": 26327680,
+    "nn_params": 2175655,
+    "world_models_published_mean": 906.0,
+    "hl_mean": 895.7781189100001,
+    "hl_se": 5.239578166809878,
+    "hl_min": 512.676056,
+    "hl_solved_rate": 0.53,
+    "nn_mean": 834.48706002,
+    "nn_se": 17.43325377595034,
+    "nn_min": 166.887055,
+    "nn_solved_rate": 0.59,
+    "paired_diff_mean": 61.29105888999999,
+    "paired_diff_se": 18.032911299474627,
+    "hl_p95_ms": 0.0602088519372046,
+    "nn_p95_ms": 0.5837089847773314
+  }
+]

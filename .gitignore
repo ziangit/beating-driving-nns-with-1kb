@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+runs/
+session-handoff.md
+x-post.txt

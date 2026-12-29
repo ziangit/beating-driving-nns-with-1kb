@@ -1,0 +1,27 @@
+{
+  "protocol": {
+    "carracing_dev_seeds": [0, 15],
+    "carracing_held_out_seeds": [1000, 1099],
+    "traffic_dev_seeds": [[0, 31], [100, 227]],
+    "traffic_held_out_seeds": [70040000, 70040255]
+  },
+  "CarRacing-v3": [
+    {"round": 0, "description": "Single-scanline road centroid chaser (y=48)", "dev_mean": 284.1},
+    {"round": 1, "description": "Multi-row centroid + PD steering (fooled by disconnected 180-deg hairpin return lanes)", "dev_mean": 541.6},
+    {"round": 3, "description": "Contiguous upward asphalt-ribbon tracing from front bumper (y=65->11), HUD blacked out", "dev_mean": 782.4},
+    {"round": 5, "description": "Stanley heading+lateral cancellation law + preview turn braking", "dev_mean": 864.9},
+    {"round": 7, "description": "4-scalar HUD-free open-loop longitudinal speed observer with cornering tire-scrub drag", "dev_mean": 894.2},
+    {"round": 10, "description": "996-byte zero-import policy (contiguous ribbon + HUD-free speed observer + apex preview)", "dev_mean": 908.75, "held_out_100_mean": 895.78, "cnn_ppo_held_out_100_mean": 834.49}
+  ],
+  "highway-fast-v0": [
+    {"round": 1, "description": "1-step greedy gap & speed heuristic", "dev2_mean": 22.40, "dev2_crash_rate": 0.312},
+    {"round": 2, "description": "2-step linear rollout (early-return margin inversion + shoulder overshoot)", "dev2_mean": 24.84, "dev2_crash_rate": 0.156},
+    {"round": 3, "description": "Min-margin across all 0.2s substeps + exponential target-lane settling", "dev2_mean": 26.00, "dev2_crash_rate": 0.102},
+    {"round": 4, "description": "998-byte recursive 3-stage lane-unit kinematic MPC + tilted OBB + distance-gated 4-car blindspot memory + blind MOBIL cut-in guard", "dev2_mean": 27.24, "dev2_crash_rate": 0.031, "held_out_256_mean": 26.672, "held_out_256_crash_rate": 0.082, "dqn_held_out_256_mean": 25.845, "dqn_held_out_256_crash_rate": 0.156}
+  ],
+  "roundabout-v0": [
+    {"round": 1, "description": "Linear constant-velocity TTC yield heuristic", "dev_mean": 8.95, "dev_crash_rate": 0.125},
+    {"round": 2, "description": "Counter-clockwise circular ring kinematic rollout (R=20m outer, R=16m inner)", "dev_mean": 9.88, "dev_crash_rate": 0.031},
+    {"round": 3, "description": "998-byte ring rollout + proactive inner-ring bypass when East approach is busy", "dev_mean": 10.12, "dev_crash_rate": 0.000, "held_out_256_mean": 10.061, "held_out_256_crash_rate": 0.023, "dqn_held_out_256_mean": 9.346, "dqn_held_out_256_crash_rate": 0.078}
+  ]
+}
